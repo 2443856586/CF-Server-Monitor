@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "source_sha": "56e7c0c216334f76569683a8f5ca592e8b151db3",
+      "version_id": "3d935d7c-93d3-4a23-bbc7-2f849cdc320b",
+      "previous_version_id": "16b8aa3c-4691-4f55-bb4b-92b7b54a62f4",
+      "deployed_at": "2026-12-01T16:04:18.042Z",
+      "backup_run_id": "46686473376",
+      "health": {
+        "checked_at": "2026-12-01T16:04:13.599Z",
+        "version": "2.8.8 Beta2",
+        "last_updated": 1796140994957,
+        "history_points": 5,
+        "agent_version": "v1.1.2"
+      }
+    },
+    {
       "source_sha": "01f16a17aea865ae26e0eedd284cf9e9427f6a88",
       "version_id": "16b8aa3c-4691-4f55-bb4b-92b7b54a62f4",
       "previous_version_id": "60478f02-9934-4bbd-82e1-ec646ec8d0dc",
@@ -10,20 +24,6 @@
         "checked_at": "2026-11-25T08:32:03.845Z",
         "version": "2.8.8 Beta2",
         "last_updated": 1795595447559,
-        "history_points": 5,
-        "agent_version": "v1.1.2"
-      }
-    },
-    {
-      "source_sha": "fc306b9fd2b6e337b45d082e01db78a33163d8b9",
-      "version_id": "60478f02-9934-4bbd-82e1-ec646ec8d0dc",
-      "previous_version_id": "75a41621-7a7d-468c-ba05-3a932a1f57a3",
-      "deployed_at": "2026-11-14T06:21:44.624Z",
-      "backup_run_id": "43565901037",
-      "health": {
-        "checked_at": "2026-11-14T06:21:41.901Z",
-        "version": "2.8.8 Beta1",
-        "last_updated": 1794637208915,
         "history_points": 5,
         "agent_version": "v1.1.2"
       }
